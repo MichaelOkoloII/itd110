@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Home — Michael Okolo</title>
+  <link rel="preconnect" href="https://www.w3schools.com">
+  <link rel="stylesheet" href="https://www.w3schools.com/w3css/4/w3.css">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Inter:300,400,600">
+  <style>
+    :root { --pad: 16px; }
+    body { font-family: Inter, system-ui, -apple-system, Segoe UI, Roboto, Arial, sans-serif; }
+    .brand { font-weight: 600; letter-spacing: .3px; }
+    .container { max-width: 1200px; margin: 0 auto; }
+    .hero {
+      background: #0f172a;
+      color: white;
+      border-radius: 12px;
+    }
+    .hero a { color: #93c5fd; }
+    .card { border-radius: 12px; }
+    .nav-active { background:#0f172a !important; color:#fff !important; }
+    .sr-only { position:absolute; width:1px; height:1px; padding:0; margin:-1px; overflow:hidden; clip:rect(0,0,0,0); white-space:nowrap; border:0; }
+    /* Improve form spacing */
+    .w3-input { margin-bottom:12px; }
+  </style>
+  <script>
+    // Mobile menu toggle
+    function toggleMenu() {
+      const x = document.getElementById('mobileMenu');
+      if (x.className.indexOf('w3-show') === -1) {
+        x.className += ' w3-show';
+      } else {
+        x.className = x.className.replace(' w3-show','');
+      }
+    }
+  </script>
+</head>
+<body class="w3-light-grey">
+  <!-- Top Nav -->
+  <div class="w3-top" role="navigation" aria-label="Primary">
+    <div class="w3-bar w3-white w3-card w3-padding-small">
+      <a href="index.html" class="w3-bar-item w3-button brand">Michael Okolo</a>
+      <a href="index.html" class="w3-bar-item w3-button w3-hide-small nav-active">Home</a>
+      <a href="about.html" class="w3-bar-item w3-button w3-hide-small ">About</a>
+      <a href="gallery.html" class="w3-bar-item w3-button w3-hide-small ">Gallery</a>
+      <a href="contact.html" class="w3-bar-item w3-button w3-hide-small ">Contact</a>
+      <!-- Hamburger -->
+      <button class="w3-bar-item w3-button w3-right w3-hide-medium w3-hide-large" aria-controls="mobileMenu" aria-expanded="false" aria-label="Open menu" onclick="toggleMenu()">☰</button>
+    </div>
+    <!-- Collapsed menu -->
+    <div id="mobileMenu" class="w3-bar-block w3-white w3-hide w3-hide-medium w3-hide-large">
+      <a href="index.html" class="w3-bar-item w3-button nav-active">Home</a>
+      <a href="about.html" class="w3-bar-item w3-button ">About</a>
+      <a href="gallery.html" class="w3-bar-item w3-button ">Gallery</a>
+      <a href="contact.html" class="w3-bar-item w3-button ">Contact</a>
+    </div>
+  </div>
+  <div class="container" style="padding-top:64px;padding-left:var(--pad);padding-right:var(--pad);">
+
+    <!-- HERO -->
+    <section class="w3-padding-32 hero w3-container w3-margin-top">
+      <h1 class="w3-xxlarge">Welcome</h1>
+      <p class="w3-large">AI & Data Analytics student • Gamer • Creator</p>
+      <p>Built with <strong>W3.CSS</strong> to match the wireframe and demonstrate a responsive layout, navigation, forms, and a gallery.</p>
+      <p><a href="https://picsum.photos/" target="_blank" rel="noopener">Placeholder images: Picsum</a> • <a href="https://loremipsum.io/" target="_blank" rel="noopener">Lorem Ipsum</a></p>
+    </section>
+
+    <!-- GRID EXAMPLE -->
+    <section class="w3-row-padding w3-margin-top">
+      <div class="w3-col s12 m6 l4">
+        <div class="w3-white w3-padding w3-card card">
+          <h3>Responsive Grid</h3>
+          <p>Using <code>w3-row</code>, <code>w3-col</code>, and size classes (<code>s12</code>, <code>m6</code>, <code>l4</code>) for mobile-first layouts.</p>
+        </div>
+      </div>
+      <div class="w3-col s12 m6 l4">
+        <div class="w3-white w3-padding w3-card card">
+          <h3>Accessible</h3>
+          <p>Semantic HTML, alt text, labels on forms, and keyboard-friendly components.</p>
+        </div>
+      </div>
+      <div class="w3-col s12 m12 l4">
+        <div class="w3-white w3-padding w3-card card">
+          <h3>Ready to Style</h3>
+          <p>Structure-first; colors & fonts can be customized later.</p>
+        </div>
+      </div>
+    </section>
+
+    <footer class="w3-center w3-small w3-text-gray" style="margin:48px 0 32px;">
+      <p>© 2025 Michael Okolo — ITD110 Assignment 4 (W3.CSS)</p>
+    </footer>
+  </div>
+</body>
+</html>

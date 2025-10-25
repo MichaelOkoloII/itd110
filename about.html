@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>About — Michael Okolo</title>
+  <link rel="preconnect" href="https://www.w3schools.com">
+  <link rel="stylesheet" href="https://www.w3schools.com/w3css/4/w3.css">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Inter:300,400,600">
+  <style>
+    :root { --pad: 16px; }
+    body { font-family: Inter, system-ui, -apple-system, Segoe UI, Roboto, Arial, sans-serif; }
+    .brand { font-weight: 600; letter-spacing: .3px; }
+    .container { max-width: 1200px; margin: 0 auto; }
+    .hero {
+      background: #0f172a;
+      color: white;
+      border-radius: 12px;
+    }
+    .hero a { color: #93c5fd; }
+    .card { border-radius: 12px; }
+    .nav-active { background:#0f172a !important; color:#fff !important; }
+    .sr-only { position:absolute; width:1px; height:1px; padding:0; margin:-1px; overflow:hidden; clip:rect(0,0,0,0); white-space:nowrap; border:0; }
+    /* Improve form spacing */
+    .w3-input { margin-bottom:12px; }
+  </style>
+  <script>
+    // Mobile menu toggle
+    function toggleMenu() {
+      const x = document.getElementById('mobileMenu');
+      if (x.className.indexOf('w3-show') === -1) {
+        x.className += ' w3-show';
+      } else {
+        x.className = x.className.replace(' w3-show','');
+      }
+    }
+  </script>
+</head>
+<body class="w3-light-grey">
+  <!-- Top Nav -->
+  <div class="w3-top" role="navigation" aria-label="Primary">
+    <div class="w3-bar w3-white w3-card w3-padding-small">
+      <a href="index.html" class="w3-bar-item w3-button brand">Michael Okolo</a>
+      <a href="index.html" class="w3-bar-item w3-button w3-hide-small ">Home</a>
+      <a href="about.html" class="w3-bar-item w3-button w3-hide-small nav-active">About</a>
+      <a href="gallery.html" class="w3-bar-item w3-button w3-hide-small ">Gallery</a>
+      <a href="contact.html" class="w3-bar-item w3-button w3-hide-small ">Contact</a>
+      <!-- Hamburger -->
+      <button class="w3-bar-item w3-button w3-right w3-hide-medium w3-hide-large" aria-controls="mobileMenu" aria-expanded="false" aria-label="Open menu" onclick="toggleMenu()">☰</button>
+    </div>
+    <!-- Collapsed menu -->
+    <div id="mobileMenu" class="w3-bar-block w3-white w3-hide w3-hide-medium w3-hide-large">
+      <a href="index.html" class="w3-bar-item w3-button ">Home</a>
+      <a href="about.html" class="w3-bar-item w3-button nav-active">About</a>
+      <a href="gallery.html" class="w3-bar-item w3-button ">Gallery</a>
+      <a href="contact.html" class="w3-bar-item w3-button ">Contact</a>
+    </div>
+  </div>
+  <div class="container" style="padding-top:64px;padding-left:var(--pad);padding-right:var(--pad);">
+
+    <section class="w3-container w3-white w3-card w3-padding-24 w3-margin-top card">
+      <h2>About Me</h2>
+      <p>
+        I'm Michael, an AI & Data Analytics student who enjoys building, gaming, and creating content.
+        This site is the structural skeleton for my final project using W3.CSS.
+      </p>
+      <div class="w3-row-padding w3-margin-top">
+        <div class="w3-col s12 m6">
+          <h3>Skills</h3>
+          <ul class="w3-ul">
+            <li>HTML & CSS fundamentals</li>
+            <li>Responsive design with W3.CSS</li>
+            <li>Beginner JavaScript</li>
+          </ul>
+        </div>
+        <div class="w3-col s12 m6">
+          <h3>Interests</h3>
+          <ul class="w3-ul">
+            <li>Gaming & community building</li>
+            <li>Poetry & music</li>
+            <li>YouTube & content creation</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <footer class="w3-center w3-small w3-text-gray" style="margin:48px 0 32px;">
+      <p>© 2025 Michael Okolo — ITD110 Assignment 4 (W3.CSS)</p>
+    </footer>
+  </div>
+</body>
+</html>
